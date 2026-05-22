@@ -1,0 +1,107 @@
+.card {
+  background: #fff;
+  border-radius: 8px;
+  padding: 0.85rem 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  border-left: 4px solid #d4d4d8;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+  transition: background 0.2s;
+}
+
+.card--pending {
+  border-left-color: #a1a1aa;
+}
+
+.card--inProgress {
+  border-left-color: #3b82f6;
+  background: #eff6ff;
+}
+
+.card--done {
+  border-left-color: #22c55e;
+  background: #f0fdf4;
+}
+
+.card-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.card-title {
+  display: block;
+  font-size: 0.92rem;
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.card-status {
+  display: block;
+  font-size: 0.72rem;
+  color: #71717a;
+  margin-top: 2px;
+  text-transform: capitalize;
+}
+
+.card--inProgress .card-status {
+  color: #2563eb;
+}
+
+.card--done .card-status {
+  color: #16a34a;
+}
+
+.card-time {
+  font-size: 1rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  color: #3f3f46;
+  min-width: 46px;
+  text-align: right;
+}
+
+.card-actions {
+  display: flex;
+  gap: 0.35rem;
+}
+
+.btn {
+  padding: 0.38rem 0.75rem;
+  border: none;
+  border-radius: 5px;
+  font-size: 0.78rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.btn-start {
+  background: #3b82f6;
+  color: #fff;
+}
+
+.btn-start:hover {
+  background: #2563eb;
+}
+
+.btn-finish {
+  background: #22c55e;
+  color: #fff;
+}
+
+.btn-finish:hover {
+  background: #16a34a;
+}
+
+.btn-delete {
+  background: #f4f4f5;
+  color: #71717a;
+}
+
+.btn-delete:hover {
+  background: #e4e4e7;
+  color: #3f3f46;
+}
